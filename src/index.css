@@ -1,0 +1,19 @@
+body {
+  background-color: #f5f6f8;
+}
+
+.task-card {
+  border-left: 4px solid var(--bs-secondary);
+}
+
+.task-card.priority-low {
+  border-left-color: var(--bs-success);
+}
+
+.task-card.priority-medium {
+  border-left-color: var(--bs-warning);
+}
+
+.task-card.priority-high {
+  border-left-color: var(--bs-danger);
+}
